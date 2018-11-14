@@ -4,7 +4,7 @@
 
 ### Justificación del proyecto:
 
-El proyecto consiste en una comunidad gamer, donde se realizan análisis de juegos de PC. Los análisis son realizados por administradores de la comunidad y consisten en describir el juego y detallar aspectos como los gráficos, sonidos y jugabilidad del mismo. La motivación principal es que los usuarios puedan buscar juegos que son de su interés, obtener una breve reseña, información acerca de los requisitos mínimos y recomendados, realizar comentarios y valoraciones.
+El proyecto consiste en una comunidad gamer, donde se realizan análisis de juegos de PC. Los análisis son realizados por todos los usuarios registrados de la comunidad y consisten en describir el juego y detallar aspectos como los gráficos, sonidos y jugabilidad del mismo. La motivación principal es que los usuarios puedan buscar juegos que son de su interés, obtener una breve reseña de ellos, información acerca de los requisitos mínimos y recomendados, realizar comentarios y valoraciones sobre estas reseñas.
 
 ### Análisis competitivo:
 
